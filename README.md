@@ -17,4 +17,6 @@ Official high-speed Node.js SDK for [SMSBD.Asia](https://smsbd.asia) (SMS Pulse)
 ### 👨‍💻 Engineering & Maintainers
 - **Official Portal:** [https://smsbd.asia](https://smsbd.asia)
 - **Infrastructure:** [CloudJinix](https://jinix.cloud) & [FiberNox](https://fibernox.com)
+- **Free eCommerce Store Builder:** [dokaan.shop](https://dokaan.shop)
+- **Free Bio-Link & Portfolio:** [aami.bio](https://aami.bio)
 Maintained by [mdrrana.dev](https://mdrrana.dev) & [FiberNox Engineering](https://fibernox.com)
